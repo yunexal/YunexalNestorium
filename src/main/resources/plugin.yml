@@ -1,0 +1,36 @@
+name: YunexalNestorium
+version: 1.0.0
+main: com.yunexal.nestorium.NestoriumPlugin
+api-version: '1.21'
+author: Nestor_Churin
+description: Hardcoded Medieval Realism, Siege Cannons, Smithing, Provisioning, Anti-Dupe & Owner World Control for Nestorium SMP
+
+commands:
+  craftguide:
+    description: Відкрити інтерактивну книгу середньовічних ремесел та схем крафту 3x3
+    usage: /<command> [id_предмета]
+    aliases: [craft, crafts, recipes]
+  nestorium:
+    description: Управління світом Nestorium, дистанцією чанків/симуляції та реліквіями
+    usage: /<command> [status|compass|view|sim|playerdist|audit|spy|give]
+    aliases: [nst, worldctrl]
+  inspect:
+    description: Режим інспектора скринь та блоків для власника світу
+    usage: /<command> [radius]
+    aliases: [ni, lookup]
+  pigeon:
+    description: Відправити поштового голуба у небі до клітки іншого гравця
+    usage: /<command> <гравець|home> <текст>
+    aliases: [letter, post]
+  shackle:
+    description: Перевірити або зняти залізні кайдани з в'язня
+    usage: /<command> [release]
+    aliases: [cuffs]
+  cannon:
+    description: Довідник артилериста та стан найближчої облогової бомбарди
+    usage: /<command> [info|guide|give]
+    aliases: [bombard]
+  forge:
+    description: Довідник коваля та стан розжарення/загартування зброї
+    usage: /<command> [info|guide|stamp]
+    aliases: [smith]
